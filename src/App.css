@@ -27,6 +27,33 @@
 .App-link {
   color: #61dafb;
 }
+/* Billing Page Inputs */
+
+.billing-input,
+.billing-textarea {
+  background: #1f2937 !important;
+  color: white !important;
+  border: 1px solid #374151 !important;
+}
+
+.billing-input::placeholder,
+.billing-textarea::placeholder {
+  color: #9ca3af !important;
+}
+/* Focus Effect */
+
+.billing-input:focus,
+.billing-textarea:focus {
+  border-color: #3b82f6;
+  box-shadow: 0 0 5px rgba(59,130,246,0.5);
+}
+
+/* Textarea */
+
+.billing-textarea {
+  min-height: 100px;
+  resize: vertical;
+}
 
 @keyframes App-logo-spin {
   from {
@@ -36,3 +63,4 @@
     transform: rotate(360deg);
   }
 }
+
